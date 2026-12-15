@@ -584,7 +584,7 @@ public class HueTalker : IDisposable
                 }
             }
 
-            var (r, g, b, isActive) = LightingColorBlender.BlendPod(
+            var (r, g, b, isActive) = HueColorSettings.BlendPod(
                 (_blueMask & positions) != 0,
                 (_redMask & positions) != 0,
                 (_greenMask & positions) != 0,

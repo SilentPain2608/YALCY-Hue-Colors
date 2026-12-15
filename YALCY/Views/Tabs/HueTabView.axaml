@@ -208,7 +208,7 @@
                                 </Grid>
                             </StackPanel>
                         </Border>
-
+<components:HuePodColorsCard />
                         <!-- Diagnostics & Status Panel -->
                         <Border Background="{DynamicResource AppInputBackground}"
                                 BorderBrush="{DynamicResource AppBorder}"

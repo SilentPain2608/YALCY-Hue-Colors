@@ -32,12 +32,13 @@
     </PropertyGroup>
 
     <ItemGroup>
-		<AvaloniaResource Include="Resources\**"/>
+		<AvaloniaResource Include="Resources\**" />
 		<Folder Include="Source\" />
     </ItemGroup>
 
     <ItemGroup>
         <PackageReference Include="Avalonia" Version="11.3.11" />
+        <PackageReference Include="Avalonia.Controls.ColorPicker" Version="11.3.11" />
         <PackageReference Include="Avalonia.Controls.DataGrid" Version="11.3.11" />
         <PackageReference Include="Avalonia.Desktop" Version="11.3.11" />
         <PackageReference Include="Avalonia.Themes.Fluent" Version="11.3.11" />

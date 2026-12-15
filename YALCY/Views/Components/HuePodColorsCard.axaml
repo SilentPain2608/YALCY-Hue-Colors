@@ -1,0 +1,53 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:vm="clr-namespace:YALCY.ViewModels"
+             x:Class="YALCY.Views.Components.HuePodColorsCard"
+             x:DataType="vm:MainWindowViewModel">
+    <Border Background="{DynamicResource AppInputBackground}"
+            BorderBrush="{DynamicResource AppBorder}"
+            BorderThickness="1"
+            CornerRadius="8"
+            Padding="14">
+        <StackPanel Spacing="10">
+            <Grid ColumnDefinitions="*,Auto">
+                <StackPanel Grid.Column="0" VerticalAlignment="Center">
+                    <TextBlock Text="Pod Colours"
+                               FontSize="12"
+                               FontWeight="Bold"
+                               Foreground="{DynamicResource AppTextPrimary}"/>
+                    <TextBlock Text="Colours your Hue lamps use for the Stage Kit LEDs"
+                               FontSize="11"
+                               Foreground="{DynamicResource AppTextMuted}"/>
+                </StackPanel>
+                <Button Grid.Column="1"
+                        Content="Reset"
+                        Command="{Binding ResetHuePodColorsCommand}"
+                        CornerRadius="7"
+                        Height="30"
+                        Padding="12,0"
+                        VerticalAlignment="Center"/>
+            </Grid>
+
+            <Grid ColumnDefinitions="*,Auto">
+                <TextBlock Grid.Column="0" Text="Blue" FontSize="11" VerticalAlignment="Center"
+                           Foreground="{DynamicResource AppTextSecondary}"/>
+                <ColorPicker Grid.Column="1" Color="{Binding HueBlueColor, Mode=TwoWay}"/>
+            </Grid>
+            <Grid ColumnDefinitions="*,Auto">
+                <TextBlock Grid.Column="0" Text="Red" FontSize="11" VerticalAlignment="Center"
+                           Foreground="{DynamicResource AppTextSecondary}"/>
+                <ColorPicker Grid.Column="1" Color="{Binding HueRedColor, Mode=TwoWay}"/>
+            </Grid>
+            <Grid ColumnDefinitions="*,Auto">
+                <TextBlock Grid.Column="0" Text="Green" FontSize="11" VerticalAlignment="Center"
+                           Foreground="{DynamicResource AppTextSecondary}"/>
+                <ColorPicker Grid.Column="1" Color="{Binding HueGreenColor, Mode=TwoWay}"/>
+            </Grid>
+            <Grid ColumnDefinitions="*,Auto">
+                <TextBlock Grid.Column="0" Text="Yellow" FontSize="11" VerticalAlignment="Center"
+                           Foreground="{DynamicResource AppTextSecondary}"/>
+                <ColorPicker Grid.Column="1" Color="{Binding HueYellowColor, Mode=TwoWay}"/>
+            </Grid>
+        </StackPanel>
+    </Border>
+</UserControl>
